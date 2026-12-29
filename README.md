@@ -1,48 +1,47 @@
-<!-- GitHub README 两列布局，避免被渲染为代码块 -->
+<div align="center">
+
+# Hi, I'm Jacky 👋
+
+**Indie Developer & AI Product Builder**  
+*Building practical AI tools, browser extensions, and native iOS apps.*
+
+[![Blog](https://img.shields.io/badge/Blog-jackyrwj.github.io-111827?style=flat-square)](https://jackyrwj.github.io/)
+[![GitHub Followers](https://img.shields.io/github/followers/jackyrwj?style=flat-square&color=2563eb)](https://github.com/jackyrwj?tab=followers)
+
+</div>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[song2radio](https://github.com/jackyrwj/song2radio)** | Turn any music playlist into an interactive radio station experience. | JavaScript · Web Audio |
+| **[scrim-ui](https://github.com/jackyrwj/scrim-ui)** | The UI layer your AI product is missing — free, composable components for AI interfaces. | TypeScript · React |
+| **[shenzhen-buffett](https://github.com/jackyrwj/shenzhen-buffett)** | CCF BDCI 2026 award-winning multi-agent quantitative investment analysis system. | Python · Multi-Agent |
+| **[favicon-studio](https://github.com/jackyrwj/favicon-studio)** | Chrome extension to apply preset or custom duotone themes to website favicons. | Chrome Extension · JS |
+| **[StickerDiary](https://github.com/jackyrwj/StickerDiary)** | Native iOS sticker & daily journal app with WidgetKit support. | Swift · iOS |
+| **[project-template](https://github.com/jackyrwj/project-template)** | Opinionated repository template with CI, CodeQL, semantic-release, and Dependabot. | GitHub Actions · DevOps |
+
+---
+
+### 🛠 Focus Areas & Stack
+
+- **AI Products & Agents** — LLM interfaces, multi-agent workflows, local LLM tooling, MCP integrations
+- **Client & Browser Apps** — Chrome Extensions, Native iOS (Swift / SwiftUI), WeChat Mini Programs
+- **Core Stack** — `TypeScript` · `Python` · `Swift` · `Next.js` · `Vue 3` · `Go` · `Node.js`
+
+---
+
+### 📊 Activity & Metrics
 
 <table>
   <tr>
-    <!-- 左侧：个人信息、联系方式、GitHub stats、Top Languages -->
-    <td valign="top" width="50%">
-      <h2>Hi there, I'm Jacky 👋</h2>
-      <ul>
-        <li>🚀 I love automating everything.</li>
-        <li>🐧 Linux is my comfort zone.</li>
-        <!-- <li>🧩 Always debugging, sometimes even in my dreams.</li> -->
-        <li>💡 I believe every problem has a solution.</li>
-        <li>📚 Lifelong learner, always curious.</li>
-        <!-- <li>🌐 Open source enthusiast.</li> -->
-        <li>🎮 Gamer at heart.</li>
-        <li>🎵 Music keeps me going.</li>
-        <!-- <li>☕ Coffee fuels my code.</li> -->
-        <!-- <li>🌱 I care about sustainability and the environment.</li> -->
-        <!-- <li>📈 Data-driven decision maker.</li>
-        <li>🛠️ DIY projects are my therapy.</li>
-        <li>🌍 I love traveling and exploring new cultures.</li> -->
-        <li>👨‍💻 Code is poetry.</li>
-        <li>🧠 Always thinking, always planning.</li>
-        <li>💬 I enjoy meaningful conversations.</li>
-        <!-- <li>📝 I document everything.</li>
-        <li>🎯 Goal-oriented and focused.</li>
-        <li>🤝 Collaboration is key.</li> -->
-        <li>🤖 I talk to AI more than to humans.</li>
-      </ul>
-      <br/>
-        <img src="https://raw.githubusercontent.com/jackyrwj/jackyrwj/master/metrics.isocalendar.svg" width="90%" />
-      <br/>
-      <div align="center">
-        <img src='https://count.getloli.com/@van?name=van&theme=asoul&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=0' width="300px" />
-      </div>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/jackyrwj/jackyrwj/master/metrics.isocalendar.svg" alt="Activity Isometric Calendar" width="100%" />
     </td>
-    <!-- 右侧：topics、stats、stars -->
-    <td valign="top" width="50%">
-      <div align="center">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jackyrwj&theme=default" alt="Top Languages" width="90%"/>
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jackyrwj&theme=default" alt="Jacky's GitHub stats" width="90%"/>
-        <br/>
-        <img src="https://raw.githubusercontent.com/jackyrwj/jackyrwj/master/metrics.plugin.stars.svg" width="90%" />
-        <br/>
-      </div>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/jackyrwj/jackyrwj/master/metrics.plugin.stars.svg" alt="Starred Metrics" width="100%" />
     </td>
   </tr>
 </table>
