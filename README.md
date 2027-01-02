@@ -21,7 +21,6 @@
 | **[shenzhen-buffett](https://github.com/jackyrwj/shenzhen-buffett)** | CCF BDCI 2026 award-winning multi-agent quantitative investment analysis system. | Python · Multi-Agent |
 | **[favicon-studio](https://github.com/jackyrwj/favicon-studio)** | Chrome extension to apply preset or custom duotone themes to website favicons. | Chrome Extension · JS |
 | **[StickerDiary](https://github.com/jackyrwj/StickerDiary)** | Native iOS sticker & daily journal app with WidgetKit support. | Swift · iOS |
-| **[project-template](https://github.com/jackyrwj/project-template)** | Opinionated repository template with CI, CodeQL, semantic-release, and Dependabot. | GitHub Actions · DevOps |
 
 ---
 
